@@ -1,6 +1,6 @@
 # Zhida Xu
 
-**M.S. Candidate in Medical Technology (Biomedical Engineering)** · School of Biomedical Engineering, Hubei University of Medicine  
+**M.S. Candidate in Rehabilitation Therapy Technology** · School of Biomedical Engineering, Hubei University of Medicine  
 **Focus:** Somatic Selection & Aging Genomics · Computational Genomics · Functional Evidence Calibration · Clinical Trial Safety · Protein Language Models
 
 [![Academic Homepage](https://img.shields.io/badge/Homepage-zxu69461--creator.github.io-0F5C6E?style=flat-square)](https://zxu69461-creator.github.io/)
